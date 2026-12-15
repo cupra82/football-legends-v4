@@ -1,9 +1,9 @@
 {
   "stats": {
-    "newQuestions": 61,
-    "total": 61,
-    "successfulSeasons": 61,
-    "missingOrIncomplete": 14
+    "newQuestions": 1,
+    "total": 62,
+    "successfulSeasons": 62,
+    "missingOrIncomplete": 13
   },
   "questions": [
     {
@@ -980,6 +980,22 @@
       "answer": 1,
       "explanation": "La classifica finale ricostruita dai risultati stagionali registra Paris Saint-Germain FC al primo posto della Ligue 1 2024-25.",
       "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/fr.1.json",
+      "sourceName": "OpenFootball Football.JSON CC0"
+    },
+    {
+      "id": "v410-title-8224efea993aab6d38",
+      "category": "La Liga",
+      "kind": "Albo d’oro campionati",
+      "difficulty": 2,
+      "question": "Chi ha conquistato la La Liga nella stagione 2024-25?",
+      "options": [
+        "Club Atlético de Madrid",
+        "FC Barcelona",
+        "Real Madrid CF"
+      ],
+      "answer": 1,
+      "explanation": "La classifica finale ricostruita dai risultati stagionali registra FC Barcelona al primo posto della La Liga 2024-25.",
+      "source": "https://raw.githubusercontent.com/openfootball/football.json/master/2024-25/es.1.json",
       "sourceName": "OpenFootball Football.JSON CC0"
     }
   ]

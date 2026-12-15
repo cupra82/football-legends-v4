@@ -1,6 +1,6 @@
 {
   "version": "3.3.4",
-  "generatedAt": "2026-12-07T22:51:33.212Z",
+  "generatedAt": "2026-12-15T06:37:54.741Z",
   "minimumPerCategory": 2000,
   "sourceStats": {
     "questions.json": {
@@ -69,11 +69,11 @@
     },
     "v410-champions-generated.json": {
       "present": true,
-      "loaded": 61
+      "loaded": 62
     }
   },
-  "rawCount": 36370,
-  "validUniquePlayable": 36304,
+  "rawCount": 36371,
+  "validUniquePlayable": 36305,
   "filteredByKind": 6,
   "invalid": 0,
   "duplicates": 60,
@@ -147,7 +147,7 @@
     "Stadi e grandi club": 28,
     "Fondazione grandi club": 27,
     "Allenatori grandi squadre": 17,
-    "Albo d’oro campionati": 61
+    "Albo d’oro campionati": 62
   },
   "categories": [
     {
@@ -169,9 +169,9 @@
     {
       "group": "Campionati",
       "category": "La Liga",
-      "available": 167,
+      "available": 168,
       "target": 2000,
-      "missing": 1833,
+      "missing": 1832,
       "met": false
     },
     {

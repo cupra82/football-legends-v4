@@ -2,7 +2,7 @@
 
 Versione generatore: **3.3.4**
 
-Totale sorgenti lette: **36370** · Domande valide, uniche e giocabili: **36304**
+Totale sorgenti lette: **36371** · Domande valide, uniche e giocabili: **36305**
 
 Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0**
 
@@ -12,7 +12,7 @@ Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0*
 |---|---|---:|---:|---:|---|
 | Campionati | Serie A | 153 | 2000 | 1847 | Da ampliare |
 | Campionati | Premier League | 200 | 2000 | 1800 | Da ampliare |
-| Campionati | La Liga | 167 | 2000 | 1833 | Da ampliare |
+| Campionati | La Liga | 168 | 2000 | 1832 | Da ampliare |
 | Campionati | Bundesliga | 193 | 2000 | 1807 | Da ampliare |
 | Campionati | Ligue 1 | 123 | 2000 | 1877 | Da ampliare |
 | Campionati | Primeira Liga portoghese | 188 | 2000 | 1812 | Da ampliare |
@@ -67,7 +67,7 @@ Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0*
 - stadiums-wikidata-generated.json: 0 elementi
 - famous-careers-generated.json: 0 elementi
 - world-v410-generated.json: 72 elementi
-- v410-champions-generated.json: 61 elementi
+- v410-champions-generated.json: 62 elementi
 
 ## Criterio di qualità
 
