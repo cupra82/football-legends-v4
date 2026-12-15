@@ -1,13 +1,17 @@
 name: V4 4.0.0 - Aggiorna tutto l'archivio (lunedi + manuale)
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '40 6 * * 1'
+
 permissions:
   contents: write
+
 concurrency:
   group: v4-ultimate-archive
   cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -60,14 +64,30 @@ jobs:
           node scripts/audit-categories.js
           node scripts/release-preflight.js
       - name: Pubblica solo gli archivi effettivamente modificati
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name 'football-legends-v4-bot'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A -- '*-generated.json' 'famous-index.json' 'wikidata-clubs.json' 'wikidata-club-cache.json' 'stadiums-wikidata-progress.json'
-          if ! git diff --cached --quiet; then
-            git commit -m 'V4: aggiornamento completo archivio calcistico'
-            git pull --rebase origin main
-            git push origin HEAD:main
-          else
+
+          # Pubblica i dati del gioco, non modifiche al codice.
+          git add -A -- '*-generated.json' 'famous-index.json' 'wikidata-clubs.json' 'wikidata-club-cache.json' 'stadiums-wikidata-progress.json' 'category-report.json' 'category-report.md'
+
+          if git diff --cached --quiet; then
             echo 'Archivio invariato: nessun nuovo commit'
+            exit 0
           fi
+
+          git commit -m 'V4: aggiornamento completo archivio calcistico'
+
+          # Alcuni generatori creano anche file di appoggio che non vanno
+          # pubblicati. Non devono bloccare il rebase con "unstaged changes".
+          if [[ -n "$(git status --porcelain)" ]]; then
+            echo 'File di appoggio non pubblicati (isolati prima del rebase):'
+            git status --short
+            git stash push --include-untracked -m 'v4-actions-temporary-uncommitted' >/dev/null
+          fi
+
+          # Integra eventuali commit arrivati nel frattempo e pubblica.
+          git pull --rebase origin main
+          git push origin HEAD:main
