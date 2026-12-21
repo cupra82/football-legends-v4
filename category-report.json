@@ -1,6 +1,6 @@
 {
   "version": "3.3.4",
-  "generatedAt": "2026-12-15T06:37:54.741Z",
+  "generatedAt": "2026-12-21T16:05:17.974Z",
   "minimumPerCategory": 2000,
   "sourceStats": {
     "questions.json": {
@@ -21,7 +21,7 @@
     },
     "questions-generated.json": {
       "present": true,
-      "loaded": 1409
+      "loaded": 1420
     },
     "people-generated.json": {
       "present": true,
@@ -61,7 +61,7 @@
     },
     "famous-careers-generated.json": {
       "present": true,
-      "loaded": 0
+      "loaded": 1
     },
     "world-v410-generated.json": {
       "present": true,
@@ -72,8 +72,8 @@
       "loaded": 62
     }
   },
-  "rawCount": 36371,
-  "validUniquePlayable": 36305,
+  "rawCount": 36383,
+  "validUniquePlayable": 36317,
   "filteredByKind": 6,
   "invalid": 0,
   "duplicates": 60,
@@ -94,10 +94,10 @@
     "Stadi e città": 25,
     "Grandi protagonisti": 37,
     "Grandi derby": 11,
-    "Confronti tra club": 262,
-    "Podio del campionato": 456,
-    "Record del campionato": 565,
-    "Campioni e classifiche": 126,
+    "Record del campionato": 570,
+    "Podio del campionato": 459,
+    "Confronti tra club": 264,
+    "Campioni e classifiche": 127,
     "Epoca dei protagonisti": 5758,
     "Nazionalità": 6426,
     "Ruolo": 5757,
@@ -144,6 +144,7 @@
     "Paesi e stadi": 74,
     "Derby storici": 45,
     "Cronologia Pallone d’Oro": 48,
+    "Carriere incrociate Wikidata": 1,
     "Stadi e grandi club": 28,
     "Fondazione grandi club": 27,
     "Allenatori grandi squadre": 17,
@@ -169,9 +170,9 @@
     {
       "group": "Campionati",
       "category": "La Liga",
-      "available": 168,
+      "available": 179,
       "target": 2000,
-      "missing": 1832,
+      "missing": 1821,
       "met": false
     },
     {
@@ -329,9 +330,9 @@
     {
       "group": "Protagonisti e storia",
       "category": "Leggende del calcio",
-      "available": 225,
+      "available": 226,
       "target": 2000,
-      "missing": 1775,
+      "missing": 1774,
       "met": false
     },
     {

@@ -1,1 +1,29 @@
-{"stats":{"note":"Lanciare workflow per creare domande da Wikidata"},"questions":[]}
+{
+  "stats": {
+    "at": "2026-12-21T16:05:17.626Z",
+    "source": "Wikidata P54 + selezione internazionale",
+    "peopleConsidered": 3608,
+    "multiClub": 668,
+    "famousQuestions": 1,
+    "newQuestions": 1,
+    "total": 1
+  },
+  "questions": [
+    {
+      "id": "career-link-bee774d9cb5aa9503e2f",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Filippo Inzaghi, secondo le schede Wikidata?",
+      "options": [
+        "Pistoiese Football Club e US Triestina Calcio 1918",
+        "Atalanta Bergamasca Calcio e Juventus FC",
+        "Società Sportiva San Giovanni e USD Novese"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata registra Filippo Inzaghi tra i calciatori di Atalanta Bergamasca Calcio e Juventus FC.",
+      "source": "https://www.wikidata.org/wiki/Q126503",
+      "sourceName": "Wikidata CC0"
+    }
+  ]
+}

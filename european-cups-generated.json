@@ -14,22 +14,22 @@
     "perSeason": [
       {
         "competition": "Champions League",
-        "season": "2011-12",
-        "newQuestions": 0
-      },
-      {
-        "competition": "Champions League",
         "season": "2012-13",
         "newQuestions": 0
       },
       {
         "competition": "Champions League",
-        "season": "2014-15",
+        "season": "2013-14",
         "newQuestions": 0
       },
       {
         "competition": "Champions League",
-        "season": "2013-14",
+        "season": "2011-12",
+        "newQuestions": 0
+      },
+      {
+        "competition": "Champions League",
+        "season": "2014-15",
         "newQuestions": 0
       },
       {
@@ -114,7 +114,7 @@
       },
       {
         "competition": "Conference League",
-        "season": "2021-22",
+        "season": "2022-23",
         "newQuestions": 0
       },
       {
@@ -124,7 +124,7 @@
       },
       {
         "competition": "Conference League",
-        "season": "2022-23",
+        "season": "2021-22",
         "newQuestions": 0
       },
       {
