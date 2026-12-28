@@ -1,14 +1,318 @@
 {
   "stats": {
-    "at": "2026-12-21T16:05:17.626Z",
+    "at": "2026-12-28T17:17:41.573Z",
     "source": "Wikidata P54 + selezione internazionale",
-    "peopleConsidered": 3608,
-    "multiClub": 668,
-    "famousQuestions": 1,
-    "newQuestions": 1,
-    "total": 1
+    "peopleConsidered": 7581,
+    "multiClub": 1234,
+    "famousQuestions": 20,
+    "newQuestions": 19,
+    "total": 20
   },
   "questions": [
+    {
+      "id": "career-link-012136955b47dd105564",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Giuseppe Dossena, secondo le schede Wikidata?",
+      "options": [
+        "Pistoiese Football Club e UC Sampdoria",
+        "Internazionale Torino e Macclesfield F.C.",
+        "Giugliano Calcio 1928 e Valencia Club de Fútbol"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra Giuseppe Dossena tra i calciatori di Pistoiese Football Club e UC Sampdoria.",
+      "source": "https://www.wikidata.org/wiki/Q726054",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-05f91bcc59874213c1d7",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Pietro Rava, secondo le schede Wikidata?",
+      "options": [
+        "Matera 1933 e Uprising FC",
+        "Alma Juventus Fano 1906 e Real Sociedad de Fútbol",
+        "Forza e Coraggio Alessandria e Juventus FC"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata registra Pietro Rava tra i calciatori di Forza e Coraggio Alessandria e Juventus FC.",
+      "source": "https://www.wikidata.org/wiki/Q378122",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-068c9e8d2eced9b4855a",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di David Villa, secondo le schede Wikidata?",
+      "options": [
+        "Real Zaragoza e Valencia Club de Fútbol",
+        "Acireale FC e Uprising FC",
+        "East Fife Football Club e Pistoiese Football Club"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra David Villa tra i calciatori di Real Zaragoza e Valencia Club de Fútbol.",
+      "source": "https://www.wikidata.org/wiki/Q83006",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-0a46b3b5250e4060c595",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Roberto Anzolin, secondo le schede Wikidata?",
+      "options": [
+        "Clydebank F.C. e Como 1907",
+        "Clyde Football Club e FC Südtirol",
+        "Atalanta Bergamasca Calcio e Città di Casale"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata registra Roberto Anzolin tra i calciatori di Atalanta Bergamasca Calcio e Città di Casale.",
+      "source": "https://www.wikidata.org/wiki/Q62255",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-0bf853c6f247c72f5f73",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Alexis Ruano Delgado, secondo le schede Wikidata?",
+      "options": [
+        "Sevilla Fútbol Club e Valencia Club de Fútbol",
+        "Chieti F.C. 1922 e USD Novese",
+        "Ravenna Football Club e Real Sociedad de Fútbol"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra Alexis Ruano Delgado tra i calciatori di Sevilla Fútbol Club e Valencia Club de Fútbol.",
+      "source": "https://www.wikidata.org/wiki/Q312942",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-0c729307b8c2c5e0659c",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Jon Andoni Goikoetxea, secondo le schede Wikidata?",
+      "options": [
+        "Club Atlético Osasuna e Real Sociedad de Fútbol",
+        "FC Südtirol e Sevilla Fútbol Club",
+        "Città di Casale e Macclesfield F.C."
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra Jon Andoni Goikoetxea tra i calciatori di Club Atlético Osasuna e Real Sociedad de Fútbol.",
+      "source": "https://www.wikidata.org/wiki/Q358222",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-0c8c3ad9147c80ae7694",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Vladimir Jugović, secondo le schede Wikidata?",
+      "options": [
+        "Juventus FC e UC Sampdoria",
+        "Forza e Coraggio Alessandria e Internazionale Torino",
+        "Alma Juventus Fano 1906 e Dumbarton Football Club"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra Vladimir Jugović tra i calciatori di Juventus FC e UC Sampdoria.",
+      "source": "https://www.wikidata.org/wiki/Q146119",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-0c8da21232fdd9eea00f",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di José Campaña, secondo le schede Wikidata?",
+      "options": [
+        "Ravenna Football Club e S.P.A.L.",
+        "Sevilla Fútbol Club e UC Sampdoria",
+        "Atalanta Bergamasca Calcio e Real Zaragoza"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata registra José Campaña tra i calciatori di Sevilla Fútbol Club e UC Sampdoria.",
+      "source": "https://www.wikidata.org/wiki/Q2406998",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-0f914f7e937484cfe5e9",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Javier de Pedro, secondo le schede Wikidata?",
+      "options": [
+        "AC Perugia Calcio e Real Sociedad de Fútbol",
+        "FC Südtirol e Juventus FC",
+        "Cesena Football Club e Clydebank F.C."
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra Javier de Pedro tra i calciatori di AC Perugia Calcio e Real Sociedad de Fútbol.",
+      "source": "https://www.wikidata.org/wiki/Q462237",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-10b75f000dc4d9f575de",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Rolando Bianchi, secondo le schede Wikidata?",
+      "options": [
+        "Società Sportiva San Giovanni e US Triestina Calcio 1918",
+        "AC Perugia Calcio e Atalanta Bergamasca Calcio",
+        "Forza e Coraggio Alessandria e Raith Rovers Football Club"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata registra Rolando Bianchi tra i calciatori di AC Perugia Calcio e Atalanta Bergamasca Calcio.",
+      "source": "https://www.wikidata.org/wiki/Q311813",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-113256aacc5d1768d0a9",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Enrico Chiesa, secondo le schede Wikidata?",
+      "options": [
+        "FC Südtirol e S.P.A.L.",
+        "Atalanta Bergamasca Calcio e Internazionale Torino",
+        "Chieti F.C. 1922 e UC Sampdoria"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata registra Enrico Chiesa tra i calciatori di Chieti F.C. 1922 e UC Sampdoria.",
+      "source": "https://www.wikidata.org/wiki/Q345026",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-122b550f7d46869582f6",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Ernesto Chevantón, secondo le schede Wikidata?",
+      "options": [
+        "Alma Juventus Fano 1906 e Pistoiese Football Club",
+        "Atalanta Bergamasca Calcio e Sevilla Fútbol Club",
+        "Città di Casale e FC Südtirol"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata registra Ernesto Chevantón tra i calciatori di Atalanta Bergamasca Calcio e Sevilla Fútbol Club.",
+      "source": "https://www.wikidata.org/wiki/Q259247",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-12c00c1f153d12f982b5",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Marco Parolo, secondo le schede Wikidata?",
+      "options": [
+        "Alma Juventus Fano 1906 e Clyde Football Club",
+        "Internazionale Torino e Macclesfield F.C.",
+        "Como 1907 e Pistoiese Football Club"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata registra Marco Parolo tra i calciatori di Como 1907 e Pistoiese Football Club.",
+      "source": "https://www.wikidata.org/wiki/Q949938",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-169b56e18c72cb1b4848",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Marcelo Estigarribia, secondo le schede Wikidata?",
+      "options": [
+        "Atalanta Bergamasca Calcio e Juventus FC",
+        "Cesena Football Club e East Fife Football Club",
+        "Uprising FC e Valencia Club de Fútbol"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra Marcelo Estigarribia tra i calciatori di Atalanta Bergamasca Calcio e Juventus FC.",
+      "source": "https://www.wikidata.org/wiki/Q456893",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-16b688d9ae9e1cadd5d5",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Mikel González, secondo le schede Wikidata?",
+      "options": [
+        "Sevilla Fútbol Club e Società Sportiva San Giovanni",
+        "Chieti F.C. 1922 e Clydebank F.C.",
+        "Real Sociedad de Fútbol e Real Zaragoza"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata registra Mikel González tra i calciatori di Real Sociedad de Fútbol e Real Zaragoza.",
+      "source": "https://www.wikidata.org/wiki/Q112998",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-183e8e023ae16074d587",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Giacomo Bonaventura, secondo le schede Wikidata?",
+      "options": [
+        "Città di Casale e Forza e Coraggio Alessandria",
+        "Club Atlético Osasuna e S.P.A.L.",
+        "Atalanta Bergamasca Calcio e Unione Sportiva Pergolettese 1932"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata registra Giacomo Bonaventura tra i calciatori di Atalanta Bergamasca Calcio e Unione Sportiva Pergolettese 1932.",
+      "source": "https://www.wikidata.org/wiki/Q726848",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-18ea423b2fcb515ffcdd",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Paulo da Silva Barrios, secondo le schede Wikidata?",
+      "options": [
+        "Forza e Coraggio Alessandria e Sorrento Calcio 1945",
+        "Matera 1933 e US Triestina Calcio 1918",
+        "AC Perugia Calcio e Cosenza Calcio"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata registra Paulo da Silva Barrios tra i calciatori di AC Perugia Calcio e Cosenza Calcio.",
+      "source": "https://www.wikidata.org/wiki/Q310710",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-1b7931a9b315bfdf9ec0",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Christian Poulsen, secondo le schede Wikidata?",
+      "options": [
+        "Juventus FC e Sevilla Fútbol Club",
+        "Macclesfield F.C. e Raith Rovers Football Club",
+        "Acireale FC e Uprising FC"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra Christian Poulsen tra i calciatori di Juventus FC e Sevilla Fútbol Club.",
+      "source": "https://www.wikidata.org/wiki/Q204141",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "career-link-8e1defebfb2d11c40eb4",
+      "category": "Leggende del calcio",
+      "kind": "Carriere incrociate Wikidata",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Simon Kjær, secondo le schede Wikidata?",
+      "options": [
+        "Atalanta Bergamasca Calcio e Sevilla Fútbol Club",
+        "Forza e Coraggio Alessandria e Ravenna Football Club",
+        "AC Perugia Calcio e S.P.A.L."
+      ],
+      "answer": 0,
+      "explanation": "Wikidata registra Simon Kjær tra i calciatori di Atalanta Bergamasca Calcio e Sevilla Fútbol Club.",
+      "source": "https://www.wikidata.org/wiki/Q208638",
+      "sourceName": "Wikidata CC0"
+    },
     {
       "id": "career-link-bee774d9cb5aa9503e2f",
       "category": "Leggende del calcio",
@@ -16,9 +320,9 @@
       "difficulty": 2,
       "question": "Quale coppia di club compare nella carriera di Filippo Inzaghi, secondo le schede Wikidata?",
       "options": [
-        "Pistoiese Football Club e US Triestina Calcio 1918",
+        "Cosenza Calcio e Giugliano Calcio 1928",
         "Atalanta Bergamasca Calcio e Juventus FC",
-        "Società Sportiva San Giovanni e USD Novese"
+        "Club Atlético Osasuna e Valencia Club de Fútbol"
       ],
       "answer": 1,
       "explanation": "Wikidata registra Filippo Inzaghi tra i calciatori di Atalanta Bergamasca Calcio e Juventus FC.",

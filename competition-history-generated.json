@@ -17,14 +17,14 @@
         "questions": 22
       },
       {
-        "year": 1930,
-        "competition": "Mondiali",
-        "questions": 9
-      },
-      {
         "year": 1938,
         "competition": "Mondiali",
         "questions": 22
+      },
+      {
+        "year": 1930,
+        "competition": "Mondiali",
+        "questions": 9
       },
       {
         "year": 1950,
@@ -47,12 +47,17 @@
         "questions": 18
       },
       {
-        "year": 1970,
+        "year": 1966,
         "competition": "Mondiali",
         "questions": 18
       },
       {
-        "year": 1966,
+        "year": 1974,
+        "competition": "Mondiali",
+        "questions": 3
+      },
+      {
+        "year": 1970,
         "competition": "Mondiali",
         "questions": 18
       },
@@ -62,19 +67,14 @@
         "questions": 3
       },
       {
-        "year": 1982,
-        "competition": "Mondiali",
-        "questions": 6
-      },
-      {
-        "year": 1974,
-        "competition": "Mondiali",
-        "questions": 3
-      },
-      {
         "year": 1986,
         "competition": "Mondiali",
         "questions": 34
+      },
+      {
+        "year": 1982,
+        "competition": "Mondiali",
+        "questions": 6
       },
       {
         "year": 1990,
@@ -97,22 +97,17 @@
         "questions": 34
       },
       {
-        "year": 2006,
-        "competition": "Mondiali",
-        "questions": 38
-      },
-      {
         "year": 2010,
         "competition": "Mondiali",
         "questions": 34
       },
       {
-        "year": 2018,
+        "year": 2006,
         "competition": "Mondiali",
-        "questions": 37
+        "questions": 38
       },
       {
-        "year": 2014,
+        "year": 2018,
         "competition": "Mondiali",
         "questions": 37
       },
@@ -122,12 +117,17 @@
         "questions": 37
       },
       {
-        "year": 1960,
+        "year": 2014,
+        "competition": "Mondiali",
+        "questions": 37
+      },
+      {
+        "year": 1964,
         "competition": "Europei",
         "questions": 7
       },
       {
-        "year": 1964,
+        "year": 1960,
         "competition": "Europei",
         "questions": 7
       },
@@ -137,9 +137,9 @@
         "questions": 8
       },
       {
-        "year": 1976,
+        "year": 1980,
         "competition": "Europei",
-        "questions": 7
+        "questions": 5
       },
       {
         "year": 1972,
@@ -147,17 +147,17 @@
         "questions": 9
       },
       {
-        "year": 1980,
+        "year": 1976,
         "competition": "Europei",
-        "questions": 5
+        "questions": 7
       },
       {
-        "year": 1988,
+        "year": 1984,
         "competition": "Europei",
         "questions": 10
       },
       {
-        "year": 1984,
+        "year": 1988,
         "competition": "Europei",
         "questions": 10
       },
@@ -187,24 +187,24 @@
         "questions": 21
       },
       {
-        "year": 2012,
-        "competition": "Europei",
-        "questions": 21
-      },
-      {
         "year": 2016,
         "competition": "Europei",
         "questions": 37
       },
       {
-        "year": 2021,
+        "year": 2012,
         "competition": "Europei",
-        "questions": 40
+        "questions": 21
       },
       {
         "year": 2024,
         "competition": "Europei",
         "questions": 38
+      },
+      {
+        "year": 2021,
+        "competition": "Europei",
+        "questions": 40
       }
     ]
   },

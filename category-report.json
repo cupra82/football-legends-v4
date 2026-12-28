@@ -1,6 +1,6 @@
 {
   "version": "3.3.4",
-  "generatedAt": "2026-12-21T18:56:17.777Z",
+  "generatedAt": "2026-12-28T17:17:41.910Z",
   "minimumPerCategory": 2000,
   "sourceStats": {
     "questions.json": {
@@ -29,7 +29,7 @@
     },
     "wikidata-generated.json": {
       "present": true,
-      "loaded": 13692
+      "loaded": 28772
     },
     "official-questions.json": {
       "present": true,
@@ -57,11 +57,11 @@
     },
     "stadiums-wikidata-generated.json": {
       "present": true,
-      "loaded": 0
+      "loaded": 37
     },
     "famous-careers-generated.json": {
       "present": true,
-      "loaded": 1
+      "loaded": 20
     },
     "world-v410-generated.json": {
       "present": true,
@@ -72,8 +72,8 @@
       "loaded": 62
     }
   },
-  "rawCount": 36383,
-  "validUniquePlayable": 36317,
+  "rawCount": 51519,
+  "validUniquePlayable": 51453,
   "filteredByKind": 6,
   "invalid": 0,
   "duplicates": 60,
@@ -94,17 +94,17 @@
     "Stadi e città": 25,
     "Grandi protagonisti": 37,
     "Grandi derby": 11,
+    "Confronti tra club": 264,
     "Record del campionato": 570,
     "Podio del campionato": 459,
-    "Confronti tra club": 264,
     "Campioni e classifiche": 127,
     "Epoca dei protagonisti": 5758,
     "Nazionalità": 6426,
     "Ruolo": 5757,
-    "Carriere Wikidata": 3588,
-    "Biografie Wikidata": 3597,
-    "Città di nascita Wikidata": 3571,
-    "Nazionalità Wikidata": 2936,
+    "Carriere Wikidata": 7483,
+    "Biografie Wikidata": 7516,
+    "Città di nascita Wikidata": 7357,
+    "Nazionalità Wikidata": 6416,
     "Albi d’oro ufficiali": 67,
     "Finali mondiali": 22,
     "Paesi ospitanti": 39,
@@ -144,7 +144,8 @@
     "Paesi e stadi": 74,
     "Derby storici": 45,
     "Cronologia Pallone d’Oro": 48,
-    "Carriere incrociate Wikidata": 1,
+    "Stadi Wikidata": 37,
+    "Carriere incrociate Wikidata": 20,
     "Stadi e grandi club": 28,
     "Fondazione grandi club": 27,
     "Allenatori grandi squadre": 17,
@@ -306,7 +307,7 @@
     {
       "group": "Protagonisti e storia",
       "category": "Calciatori nel mondo",
-      "available": 30934,
+      "available": 46014,
       "target": 2000,
       "missing": 0,
       "met": true
@@ -330,9 +331,9 @@
     {
       "group": "Protagonisti e storia",
       "category": "Leggende del calcio",
-      "available": 226,
+      "available": 245,
       "target": 2000,
-      "missing": 1774,
+      "missing": 1755,
       "met": false
     },
     {
@@ -362,9 +363,9 @@
     {
       "group": "Altro",
       "category": "Stadi leggendari",
-      "available": 310,
+      "available": 347,
       "target": 2000,
-      "missing": 1690,
+      "missing": 1653,
       "met": false
     },
     {

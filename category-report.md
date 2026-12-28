@@ -2,7 +2,7 @@
 
 Versione generatore: **3.3.4**
 
-Totale sorgenti lette: **36383** · Domande valide, uniche e giocabili: **36317**
+Totale sorgenti lette: **51519** · Domande valide, uniche e giocabili: **51453**
 
 Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0**
 
@@ -29,14 +29,14 @@ Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0*
 | Coppe e tornei | Marcatori dei Mondiali | 0 | 2000 | 2000 | Da ampliare |
 | Coppe e tornei | Coppa Svizzera | 0 | 2000 | 2000 | Da ampliare |
 | Protagonisti e storia | Pallone d’Oro | 174 | 2000 | 1826 | Da ampliare |
-| Protagonisti e storia | Calciatori nel mondo | 30934 | 2000 | 0 | OK |
+| Protagonisti e storia | Calciatori nel mondo | 46014 | 2000 | 0 | OK |
 | Protagonisti e storia | Calciatori leggendari | 51 | 2000 | 1949 | Da ampliare |
 | Protagonisti e storia | Leggende | 12 | 2000 | 1988 | Da ampliare |
-| Protagonisti e storia | Leggende del calcio | 226 | 2000 | 1774 | Da ampliare |
+| Protagonisti e storia | Leggende del calcio | 245 | 2000 | 1755 | Da ampliare |
 | Protagonisti e storia | Allenatori e tecnici | 716 | 2000 | 1284 | Da ampliare |
 | Protagonisti e storia | Allenatori storici | 84 | 2000 | 1916 | Da ampliare |
 | Protagonisti e storia | Nazionale italiana | 6 | 2000 | 1994 | Da ampliare |
-| Altro | Stadi leggendari | 310 | 2000 | 1690 | Da ampliare |
+| Altro | Stadi leggendari | 347 | 2000 | 1653 | Da ampliare |
 | Altro | Curiosità | 10 | 2000 | 1990 | Da ampliare |
 | Altro | Derby e rivalità | 174 | 2000 | 1826 | Da ampliare |
 | Altro | Grandi club | 27 | 2000 | 1973 | Da ampliare |
@@ -57,15 +57,15 @@ Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0*
 - classics-questions.json: 156 elementi
 - questions-generated.json: 1420 elementi
 - people-generated.json: 18000 elementi
-- wikidata-generated.json: 13692 elementi
+- wikidata-generated.json: 28772 elementi
 - official-questions.json: 67 elementi
 - history-expansion.json: 483 elementi
 - deep-history.json: 350 elementi
 - competition-history-generated.json: 805 elementi
 - european-cups-generated.json: 431 elementi
 - themed-generated.json: 431 elementi
-- stadiums-wikidata-generated.json: 0 elementi
-- famous-careers-generated.json: 1 elementi
+- stadiums-wikidata-generated.json: 37 elementi
+- famous-careers-generated.json: 20 elementi
 - world-v410-generated.json: 72 elementi
 - v410-champions-generated.json: 62 elementi
 

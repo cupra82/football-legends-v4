@@ -1,1 +1,601 @@
-{"stats":{"newQuestions":0,"total":0,"clubsChecked":0},"questions":[]}
+{
+  "stats": {
+    "newQuestions": 37,
+    "total": 37,
+    "clubsChecked": 220
+  },
+  "questions": [
+    {
+      "id": "stadium-wd-Q10286",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Club Atlético Osasuna?",
+      "options": [
+        "2006",
+        "estadio Reyno de Navarra",
+        "Clint Dempsey"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega Club Atlético Osasuna allo stadio estadio Reyno de Navarra.",
+      "source": "https://www.wikidata.org/wiki/Q10286",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10300",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Rayo Vallecano de Madrid?",
+      "options": [
+        "Hamburg derby",
+        "campo de Fútbol de Vallecas",
+        "Genova"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega Rayo Vallecano de Madrid allo stadio campo de Fútbol de Vallecas.",
+      "source": "https://www.wikidata.org/wiki/Q10300",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10315",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Real Sociedad de Fútbol?",
+      "options": [
+        "stadio di Anoeta",
+        "Anoeta",
+        "1990"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Real Sociedad de Fútbol allo stadio stadio di Anoeta.",
+      "source": "https://www.wikidata.org/wiki/Q10315",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10319",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Real Valladolid Club de Fútbol?",
+      "options": [
+        "stadio José Zorrilla",
+        "Stadio Diego Armando Maradona",
+        "Roazhon Park"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Real Valladolid Club de Fútbol allo stadio stadio José Zorrilla.",
+      "source": "https://www.wikidata.org/wiki/Q10319",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10329",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Sevilla Fútbol Club?",
+      "options": [
+        "Anoeta",
+        "Vigo",
+        "Stadio Ramón Sánchez-Pizjuán"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Sevilla Fútbol Club allo stadio Stadio Ramón Sánchez-Pizjuán.",
+      "source": "https://www.wikidata.org/wiki/Q10329",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10333",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Valencia Club de Fútbol?",
+      "options": [
+        "stadio di Mestalla",
+        "Emirates Stadium",
+        "Milano"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Valencia Club de Fútbol allo stadio stadio di Mestalla.",
+      "source": "https://www.wikidata.org/wiki/Q10333",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10383",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Agrupación Deportiva Alcorcón?",
+      "options": [
+        "Partizan – Stella Rossa",
+        "stadio Santo Domingo",
+        "Derby della Svizzera"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega Agrupación Deportiva Alcorcón allo stadio stadio Santo Domingo.",
+      "source": "https://www.wikidata.org/wiki/Q10383",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1026324",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Chieti F.C. 1922?",
+      "options": [
+        "Stadio Renzo Barbera",
+        "Catania – Palermo",
+        "stadio Guido Angelini"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Chieti F.C. 1922 allo stadio stadio Guido Angelini.",
+      "source": "https://www.wikidata.org/wiki/Q1026324",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1032444",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Sestao Sport Club?",
+      "options": [
+        "Svizzera",
+        "Istanbul",
+        "stadio comunale Las Llanas"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Sestao Sport Club allo stadio stadio comunale Las Llanas.",
+      "source": "https://www.wikidata.org/wiki/Q1032444",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1038858",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Lorca Atlético Club de Fútbol?",
+      "options": [
+        "estadio Francisco Artés Carrasco",
+        "Estádio da Luz",
+        "Udine"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Lorca Atlético Club de Fútbol allo stadio estadio Francisco Artés Carrasco.",
+      "source": "https://www.wikidata.org/wiki/Q1038858",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q100354146",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Unione Sportiva Vibonese Calcio 2020-2021?",
+      "options": [
+        "stadio Luigi Razza",
+        "Estádio Municipal de Braga",
+        "Vigo"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Unione Sportiva Vibonese Calcio 2020-2021 allo stadio stadio Luigi Razza.",
+      "source": "https://www.wikidata.org/wiki/Q100354146",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q100804172",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Ternana Calcio 2020-2021?",
+      "options": [
+        "Lens – Lille",
+        "Palermo",
+        "Stadio Libero Liberati"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Ternana Calcio 2020-2021 allo stadio Stadio Libero Liberati.",
+      "source": "https://www.wikidata.org/wiki/Q100804172",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q101423729",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Unione Sportiva Grosseto 1912 2020-2021?",
+      "options": [
+        "Nizza",
+        "stadio Carlo Zecchini",
+        "Braga"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega Unione Sportiva Grosseto 1912 2020-2021 allo stadio stadio Carlo Zecchini.",
+      "source": "https://www.wikidata.org/wiki/Q101423729",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q103832431",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di CE Seagull Badalona?",
+      "options": [
+        "Badalona municipal stadiun",
+        "stadio Carlo Zecchini",
+        "St. Jakob-Park"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega CE Seagull Badalona allo stadio Badalona municipal stadiun.",
+      "source": "https://www.wikidata.org/wiki/Q103832431",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10407",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Unión Deportiva Almería?",
+      "options": [
+        "Wolfsburg",
+        "Roazhon Park",
+        "stadio dei Giochi del Mediterraneo"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Unión Deportiva Almería allo stadio stadio dei Giochi del Mediterraneo.",
+      "source": "https://www.wikidata.org/wiki/Q10407",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10467",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Futbol Club Barcelona B?",
+      "options": [
+        "Robert Lewandowski",
+        "1987",
+        "Stadio Johann Cruijff"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Futbol Club Barcelona B allo stadio Stadio Johann Cruijff.",
+      "source": "https://www.wikidata.org/wiki/Q10467",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10499",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Córdoba Club de Fútbol?",
+      "options": [
+        "Arsenal – Tottenham",
+        "stadio Nuevo Arcángel",
+        "Derby della Capitale scozzese"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega Córdoba Club de Fútbol allo stadio stadio Nuevo Arcángel.",
+      "source": "https://www.wikidata.org/wiki/Q10499",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1039641",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Logroñés CF?",
+      "options": [
+        "Estadio Las Gaunas",
+        "Derby di Zurigo",
+        "Keylor Navas"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Logroñés CF allo stadio Estadio Las Gaunas.",
+      "source": "https://www.wikidata.org/wiki/Q1039641",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1040719",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Club Lleida Esportiu?",
+      "options": [
+        "Camp d'Esports",
+        "2009",
+        "Takefusa Kubo"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Club Lleida Esportiu allo stadio Camp d'Esports.",
+      "source": "https://www.wikidata.org/wiki/Q1040719",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1046939",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Raith Rovers Football Club?",
+      "options": [
+        "Stark's Park",
+        "Manchester derby",
+        "Elland Road"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Raith Rovers Football Club allo stadio Stark's Park.",
+      "source": "https://www.wikidata.org/wiki/Q1046939",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10512",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Elche Club de Fútbol?",
+      "options": [
+        "stadio Martínez Valero",
+        "Stade de Tourbillon",
+        "Javier Hernández"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Elche Club de Fútbol allo stadio stadio Martínez Valero.",
+      "source": "https://www.wikidata.org/wiki/Q10512",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1052365",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Acireale FC?",
+      "options": [
+        "Derbi sevillano",
+        "Stadio Aci e Galatea",
+        "Stadio Diego Armando Maradona"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega Acireale FC allo stadio Stadio Aci e Galatea.",
+      "source": "https://www.wikidata.org/wiki/Q1052365",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1056821",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Unione Sportiva Pontedera 1912?",
+      "options": [
+        "stadio Ettore Mannucci",
+        "Stadio Artemio Franchi",
+        "Eternal derby"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Unione Sportiva Pontedera 1912 allo stadio stadio Ettore Mannucci.",
+      "source": "https://www.wikidata.org/wiki/Q1056821",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1057306",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Football Club Bolzano 1996?",
+      "options": [
+        "stadio Druso",
+        "Zurigo",
+        "Monaco"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Football Club Bolzano 1996 allo stadio stadio Druso.",
+      "source": "https://www.wikidata.org/wiki/Q1057306",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1058649",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Giugliano Calcio 1928?",
+      "options": [
+        "Der Klassiker",
+        "2008",
+        "stadio Alberto De Cristofaro"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Giugliano Calcio 1928 allo stadio stadio Alberto De Cristofaro.",
+      "source": "https://www.wikidata.org/wiki/Q1058649",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q105067244",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di SCD Independiente (women)?",
+      "options": [
+        "Craven Cottage",
+        "Camp de l'Antoniana",
+        "Catania – Palermo"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega SCD Independiente (women) allo stadio Camp de l'Antoniana.",
+      "source": "https://www.wikidata.org/wiki/Q105067244",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1067737",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Unión Deportiva Logroñés?",
+      "options": [
+        "Estadio Las Gaunas",
+        "Swissporarena",
+        "2022"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Unión Deportiva Logroñés allo stadio Estadio Las Gaunas.",
+      "source": "https://www.wikidata.org/wiki/Q1067737",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1067750",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Real Sociedad de Fútbol B?",
+      "options": [
+        "Weserstadion",
+        "Balaídos",
+        "Zubieta Facilities"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Real Sociedad de Fútbol B allo stadio Zubieta Facilities.",
+      "source": "https://www.wikidata.org/wiki/Q1067750",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q106945813",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Macclesfield F.C.?",
+      "options": [
+        "Stadio Via del Mare",
+        "Moss Rose",
+        "Franz Beckenbauer"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega Macclesfield F.C. allo stadio Moss Rose.",
+      "source": "https://www.wikidata.org/wiki/Q106945813",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q106963002",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di UE Sami?",
+      "options": [
+        "Camp Municipal del Sami",
+        "2003",
+        "Parc des Princes"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega UE Sami allo stadio Camp Municipal del Sami.",
+      "source": "https://www.wikidata.org/wiki/Q106963002",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q107133783",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di CF Virgen de Lluc?",
+      "options": [
+        "Firenze",
+        "Camp Municipal Verge de Lluc",
+        "Eternal derby croato"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata collega CF Virgen de Lluc allo stadio Camp Municipal Verge de Lluc.",
+      "source": "https://www.wikidata.org/wiki/Q107133783",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q107222619",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Guidonia Montecelio 1937 Football Club?",
+      "options": [
+        "Stadio comunale",
+        "Stamford Bridge",
+        "Chelsea – Fulham"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Guidonia Montecelio 1937 Football Club allo stadio Stadio comunale.",
+      "source": "https://www.wikidata.org/wiki/Q107222619",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1077477",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Società Sportiva San Giovanni?",
+      "options": [
+        "campo sportivo di Borgo Maggiore",
+        "Ajax – PSV Eindhoven",
+        "1968"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Società Sportiva San Giovanni allo stadio campo sportivo di Borgo Maggiore.",
+      "source": "https://www.wikidata.org/wiki/Q1077477",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1082282",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Licata Calcio 1931?",
+      "options": [
+        "Basilea",
+        "Cechia",
+        "stadio Dino Liotta"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Licata Calcio 1931 allo stadio stadio Dino Liotta.",
+      "source": "https://www.wikidata.org/wiki/Q1082282",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1082290",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Matera 1933?",
+      "options": [
+        "Stadion Wankdorf",
+        "Dortmund",
+        "stadio XXI Settembre-Franco Salerno"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Matera 1933 allo stadio stadio XXI Settembre-Franco Salerno.",
+      "source": "https://www.wikidata.org/wiki/Q1082290",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q1082980",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Institute Football Club?",
+      "options": [
+        "Benfica – Sporting CP",
+        "Napoli",
+        "Riverside Stadium"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata collega Institute Football Club allo stadio Riverside Stadium.",
+      "source": "https://www.wikidata.org/wiki/Q1082980",
+      "sourceName": "Wikidata (CC0)"
+    },
+    {
+      "id": "stadium-wd-Q10856254",
+      "category": "Stadi leggendari",
+      "kind": "Stadi Wikidata",
+      "difficulty": 2,
+      "question": "Quale stadio è indicato da Wikidata come impianto di casa di Newcastle West End F.C.?",
+      "options": [
+        "St James’ Park",
+        "Slavia Praga – Sparta Praga",
+        "Stadio Renzo Barbera"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata collega Newcastle West End F.C. allo stadio St James’ Park.",
+      "source": "https://www.wikidata.org/wiki/Q10856254",
+      "sourceName": "Wikidata (CC0)"
+    }
+  ]
+}

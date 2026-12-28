@@ -14,12 +14,12 @@
     "perSeason": [
       {
         "competition": "Champions League",
-        "season": "2012-13",
+        "season": "2013-14",
         "newQuestions": 0
       },
       {
         "competition": "Champions League",
-        "season": "2013-14",
+        "season": "2012-13",
         "newQuestions": 0
       },
       {
@@ -44,12 +44,12 @@
       },
       {
         "competition": "Champions League",
-        "season": "2017-18",
+        "season": "2018-19",
         "newQuestions": 0
       },
       {
         "competition": "Champions League",
-        "season": "2018-19",
+        "season": "2017-18",
         "newQuestions": 0
       },
       {
@@ -59,27 +59,17 @@
       },
       {
         "competition": "Champions League",
-        "season": "2021-22",
-        "newQuestions": 0
-      },
-      {
-        "competition": "Champions League",
         "season": "2020-21",
         "newQuestions": 0
       },
       {
         "competition": "Champions League",
+        "season": "2021-22",
+        "newQuestions": 0
+      },
+      {
+        "competition": "Champions League",
         "season": "2022-23",
-        "newQuestions": 0
-      },
-      {
-        "competition": "Champions League",
-        "season": "2023-24",
-        "newQuestions": 0
-      },
-      {
-        "competition": "Champions League",
-        "season": "2024-25",
         "newQuestions": 0
       },
       {
@@ -88,6 +78,16 @@
         "newQuestions": 0
       },
       {
+        "competition": "Champions League",
+        "season": "2023-24",
+        "newQuestions": 0
+      },
+      {
+        "competition": "Champions League",
+        "season": "2024-25",
+        "newQuestions": 0
+      },
+      {
         "competition": "Europa League",
         "season": "2020-21",
         "newQuestions": 0
@@ -119,12 +119,12 @@
       },
       {
         "competition": "Conference League",
-        "season": "2023-24",
+        "season": "2021-22",
         "newQuestions": 0
       },
       {
         "competition": "Conference League",
-        "season": "2021-22",
+        "season": "2023-24",
         "newQuestions": 0
       },
       {
