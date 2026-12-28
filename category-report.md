@@ -2,7 +2,7 @@
 
 Versione generatore: **3.3.4**
 
-Totale sorgenti lette: **51519** · Domande valide, uniche e giocabili: **51453**
+Totale sorgenti lette: **51562** · Domande valide, uniche e giocabili: **51496**
 
 Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0**
 
@@ -32,8 +32,8 @@ Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0*
 | Protagonisti e storia | Calciatori nel mondo | 46014 | 2000 | 0 | OK |
 | Protagonisti e storia | Calciatori leggendari | 51 | 2000 | 1949 | Da ampliare |
 | Protagonisti e storia | Leggende | 12 | 2000 | 1988 | Da ampliare |
-| Protagonisti e storia | Leggende del calcio | 245 | 2000 | 1755 | Da ampliare |
-| Protagonisti e storia | Allenatori e tecnici | 716 | 2000 | 1284 | Da ampliare |
+| Protagonisti e storia | Leggende del calcio | 250 | 2000 | 1750 | Da ampliare |
+| Protagonisti e storia | Allenatori e tecnici | 754 | 2000 | 1246 | Da ampliare |
 | Protagonisti e storia | Allenatori storici | 84 | 2000 | 1916 | Da ampliare |
 | Protagonisti e storia | Nazionale italiana | 6 | 2000 | 1994 | Da ampliare |
 | Altro | Stadi leggendari | 347 | 2000 | 1653 | Da ampliare |
@@ -66,7 +66,7 @@ Filtrate per tipo non desiderato: **6** · Duplicati: **60** · Non valide: **0*
 - themed-generated.json: 431 elementi
 - stadiums-wikidata-generated.json: 37 elementi
 - famous-careers-generated.json: 20 elementi
-- world-v410-generated.json: 72 elementi
+- world-v410-generated.json: 115 elementi
 - v410-champions-generated.json: 62 elementi
 
 ## Criterio di qualità

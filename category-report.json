@@ -1,6 +1,6 @@
 {
   "version": "3.3.4",
-  "generatedAt": "2026-12-28T17:17:41.910Z",
+  "generatedAt": "2026-12-28T20:00:25.480Z",
   "minimumPerCategory": 2000,
   "sourceStats": {
     "questions.json": {
@@ -65,15 +65,15 @@
     },
     "world-v410-generated.json": {
       "present": true,
-      "loaded": 72
+      "loaded": 115
     },
     "v410-champions-generated.json": {
       "present": true,
       "loaded": 62
     }
   },
-  "rawCount": 51519,
-  "validUniquePlayable": 51453,
+  "rawCount": 51562,
+  "validUniquePlayable": 51496,
   "filteredByKind": 6,
   "invalid": 0,
   "duplicates": 60,
@@ -148,7 +148,8 @@
     "Carriere incrociate Wikidata": 20,
     "Stadi e grandi club": 28,
     "Fondazione grandi club": 27,
-    "Allenatori grandi squadre": 17,
+    "Allenatori grandi squadre": 55,
+    "Carriere di grandi protagonisti": 5,
     "Albo d’oro campionati": 62
   },
   "categories": [
@@ -331,17 +332,17 @@
     {
       "group": "Protagonisti e storia",
       "category": "Leggende del calcio",
-      "available": 245,
+      "available": 250,
       "target": 2000,
-      "missing": 1755,
+      "missing": 1750,
       "met": false
     },
     {
       "group": "Protagonisti e storia",
       "category": "Allenatori e tecnici",
-      "available": 716,
+      "available": 754,
       "target": 2000,
-      "missing": 1284,
+      "missing": 1246,
       "met": false
     },
     {

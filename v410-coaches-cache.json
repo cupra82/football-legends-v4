@@ -101,6 +101,282 @@
       "club": "Calcio Portogruaro-Summaga",
       "coachId": "Q533753",
       "coach": "Armando Madonna"
+    },
+    {
+      "clubId": "Q10329",
+      "club": "Sevilla Fútbol Club",
+      "coachId": "Q2531438",
+      "coach": "Luis García Plaza"
+    },
+    {
+      "clubId": "Q10333",
+      "club": "Valencia Club de Fútbol",
+      "coachId": "Q194311",
+      "coach": "Javier Aguirre"
+    },
+    {
+      "clubId": "Q10467",
+      "club": "Futbol Club Barcelona B",
+      "coachId": "Q186330",
+      "coach": "Rafael Márquez"
+    },
+    {
+      "clubId": "Q108909195",
+      "club": "Valencia CF Femenino B",
+      "coachId": "Q581360",
+      "coach": "Fernando Martín Carreras"
+    },
+    {
+      "clubId": "Q12236",
+      "club": "Real Racing Club de Santander",
+      "coachId": "Q58839682",
+      "coach": "José Alberto López"
+    },
+    {
+      "clubId": "Q12278",
+      "club": "Real Sporting de Gijón",
+      "coachId": "Q32981622",
+      "coach": "Nicolás Larcamón"
+    },
+    {
+      "clubId": "Q1130849",
+      "club": "Liverpool FC",
+      "coachId": "Q317216",
+      "coach": "Andoni Iraola"
+    },
+    {
+      "clubId": "Q118500005",
+      "club": "Real Sporting de Gijón C",
+      "coachId": "Q135473812",
+      "coach": "Pablo Pantiga"
+    },
+    {
+      "clubId": "Q12297",
+      "club": "Villarreal Club de Fútbol",
+      "coachId": "Q2499750",
+      "coach": "Iñigo Pérez"
+    },
+    {
+      "clubId": "Q18274",
+      "club": "F.C. United of Manchester",
+      "coachId": "Q1783597",
+      "coach": "Karl Marginson"
+    },
+    {
+      "clubId": "Q18485",
+      "club": "Newcastle Town Football Club",
+      "coachId": "Q2065132",
+      "coach": "Robin van der Laan"
+    },
+    {
+      "clubId": "Q18656",
+      "club": "Manchester United FC",
+      "coachId": "Q313000",
+      "coach": "Mauricio Pochettino"
+    },
+    {
+      "clubId": "Q18711",
+      "club": "Aston Villa F.C.",
+      "coachId": "Q295610",
+      "coach": "Unai Emery"
+    },
+    {
+      "clubId": "Q18716",
+      "club": "Newcastle United Football Club",
+      "coachId": "Q690028",
+      "coach": "Matthias Jaissle"
+    },
+    {
+      "clubId": "Q18723",
+      "club": "Queens Park Rangers F.C.",
+      "coachId": "Q59390957",
+      "coach": "Julien Stéphan"
+    },
+    {
+      "clubId": "Q1849964",
+      "club": "Stalybridge Celtic Football Club",
+      "coachId": "Q6195480",
+      "coach": "Jim Harvey"
+    },
+    {
+      "clubId": "Q17317546",
+      "club": "Manchester 62 Football Club",
+      "coachId": "Q5936460",
+      "coach": "José Pedrosa Galán"
+    },
+    {
+      "clubId": "Q18741",
+      "club": "Tottenham Hotspur F.C.",
+      "coachId": "Q2032119",
+      "coach": "Roberto De Zerbi"
+    },
+    {
+      "clubId": "Q19481",
+      "club": "Leicester City F.C.",
+      "coachId": "Q5525857",
+      "coach": "Gary Rowett"
+    },
+    {
+      "clubId": "Q19490",
+      "club": "Nottingham Forest Football Club",
+      "coachId": "Q874777",
+      "coach": "Oliver Glasner"
+    },
+    {
+      "clubId": "Q19593",
+      "club": "Celtic Football Club",
+      "coachId": "Q310263",
+      "coach": "Martin O'Neill"
+    },
+    {
+      "clubId": "Q19597",
+      "club": "Rangers Football Club",
+      "coachId": "Q2700604",
+      "coach": "Derek McInnes"
+    },
+    {
+      "clubId": "Q2096167",
+      "club": "UWIC Inter Cardiff Football Club",
+      "coachId": "Q5109563",
+      "coach": "Christian Edwards"
+    },
+    {
+      "clubId": "Q19576926",
+      "club": "Boca Juniors F.C.",
+      "coachId": "Q7610751",
+      "coach": "Stephen Vaughan, Jr."
+    },
+    {
+      "clubId": "Q2332097",
+      "club": "Club de Fútbol Sporting Mahonés",
+      "coachId": "Q3816945",
+      "coach": "Lluís Elcacho"
+    },
+    {
+      "clubId": "Q2346842",
+      "club": "Futbol Club Barcelona C",
+      "coachId": "Q5572968",
+      "coach": "Juan Carlos Rojo"
+    },
+    {
+      "clubId": "Q2380229",
+      "club": "Liverpool F.C. Reserves and Academy",
+      "coachId": "Q4717218",
+      "coach": "Alex Inglethorpe"
+    },
+    {
+      "clubId": "Q2512049",
+      "club": "Sporting Villanueva Promesas",
+      "coachId": "Q5662618",
+      "coach": "Albert Ferri"
+    },
+    {
+      "clubId": "Q2541808",
+      "club": "Carrick Rangers Football Club",
+      "coachId": "Q10427513",
+      "coach": "Stephen Baxter"
+    },
+    {
+      "clubId": "Q2593147",
+      "club": "Manchester United F.C. Reserves and Academy",
+      "coachId": "Q18976",
+      "coach": "Ole Gunnar Solskjær"
+    },
+    {
+      "clubId": "Q2593147",
+      "club": "Manchester United F.C. Reserves and Academy",
+      "coachId": "Q2427511",
+      "coach": "Warren Joyce"
+    },
+    {
+      "clubId": "Q2669653",
+      "club": "Chelsea F.C. Development Squad and Academy",
+      "coachId": "Q5262799",
+      "coach": "Dermot Drummy"
+    },
+    {
+      "clubId": "Q2890475",
+      "club": "Brora Rangers F.C.",
+      "coachId": "Q5241701",
+      "coach": "Davie Kirkwood"
+    },
+    {
+      "clubId": "Q2890475",
+      "club": "Brora Rangers F.C.",
+      "coachId": "Q19662894",
+      "coach": "Steven Mackay"
+    },
+    {
+      "clubId": "Q2982210",
+      "club": "Sporting de Gijón B",
+      "coachId": "Q7410884",
+      "coach": "Samuel Baños Cardín"
+    },
+    {
+      "clubId": "Q4384231",
+      "club": "Arsenal F.C. Under-21s and Academy",
+      "coachId": "Q70550",
+      "coach": "Per Mertesacker"
+    },
+    {
+      "clubId": "Q4384231",
+      "club": "Arsenal F.C. Under-21s and Academy",
+      "coachId": "Q7704175",
+      "coach": "Terry Burton"
+    },
+    {
+      "clubId": "Q50602",
+      "club": "Manchester City FC",
+      "coachId": "Q317282",
+      "coach": "Enzo Maresca"
+    },
+    {
+      "clubId": "Q5058516",
+      "club": "Celtic Nation F.C.",
+      "coachId": "Q10526519",
+      "coach": "Steven Skinner"
+    },
+    {
+      "clubId": "Q518259",
+      "club": "Berwick Rangers Football Club",
+      "coachId": "Q6223615",
+      "coach": "John Brownlie"
+    },
+    {
+      "clubId": "Q518259",
+      "club": "Berwick Rangers Football Club",
+      "coachId": "Q6776563",
+      "coach": "Martin Scott"
+    },
+    {
+      "clubId": "Q5178943",
+      "club": "Cove Rangers F.C.",
+      "coachId": "Q723163",
+      "coach": "Paul Hartley"
+    },
+    {
+      "clubId": "Q54818167",
+      "club": "Manchester United Women Football Club",
+      "coachId": "Q60691960",
+      "coach": "Marc Skinner"
+    },
+    {
+      "clubId": "Q5794",
+      "club": "Everton Football Club",
+      "coachId": "Q297252",
+      "coach": "David Moyes"
+    },
+    {
+      "clubId": "Q6101985",
+      "club": "Real Madrid Juvenil",
+      "coachId": "Q250901",
+      "coach": "Álvaro Arbeloa"
+    },
+    {
+      "clubId": "Q6576785",
+      "club": "Newcastle United F.C. Reserves and Academy",
+      "coachId": "Q2634624",
+      "coach": "Willie Donachie"
     }
   ],
   "checked": [
@@ -200,6 +476,206 @@
     "Q7863453",
     "Q913041",
     "Q950089",
-    "Q954970"
+    "Q954970",
+    "Q10329",
+    "Q10333",
+    "Q10467",
+    "Q105067244",
+    "Q106254447",
+    "Q106963622",
+    "Q107613011",
+    "Q108112884",
+    "Q108377045",
+    "Q108402654",
+    "Q10856254",
+    "Q108872338",
+    "Q108909195",
+    "Q109255292",
+    "Q1094113",
+    "Q109592692",
+    "Q109604071",
+    "Q110534518",
+    "Q111940349",
+    "Q111949082",
+    "Q112160842",
+    "Q112205002",
+    "Q112221121",
+    "Q112739760",
+    "Q1130849",
+    "Q113114904",
+    "Q113213217",
+    "Q113331354",
+    "Q113614701",
+    "Q114352804",
+    "Q117349606",
+    "Q118500005",
+    "Q11955204",
+    "Q12236",
+    "Q12278",
+    "Q122782157",
+    "Q12297",
+    "Q1246437",
+    "Q125101918",
+    "Q134548978",
+    "Q134549668",
+    "Q134978709",
+    "Q134984624",
+    "Q136346131",
+    "Q140043469",
+    "Q140053075",
+    "Q140290632",
+    "Q15217158",
+    "Q16245651",
+    "Q16549751",
+    "Q16825077",
+    "Q16837952",
+    "Q16838884",
+    "Q16840166",
+    "Q16841361",
+    "Q16841795",
+    "Q16843195",
+    "Q16844049",
+    "Q16844566",
+    "Q16852444",
+    "Q16959883",
+    "Q17317546",
+    "Q17512929",
+    "Q18274",
+    "Q18304",
+    "Q18485",
+    "Q1849964",
+    "Q18552",
+    "Q18656",
+    "Q18711",
+    "Q18716",
+    "Q18723",
+    "Q18741",
+    "Q19481",
+    "Q19490",
+    "Q19576926",
+    "Q19577162",
+    "Q19593",
+    "Q19597",
+    "Q19654401",
+    "Q19903592",
+    "Q19949972",
+    "Q20106615",
+    "Q2031317",
+    "Q20712010",
+    "Q20804897",
+    "Q2096167",
+    "Q2164436",
+    "Q2176171",
+    "Q21986021",
+    "Q2312836",
+    "Q2332097",
+    "Q2346842",
+    "Q2380229",
+    "Q2409316",
+    "Q2428837",
+    "Q24895913",
+    "Q2512049",
+    "Q25160385",
+    "Q25238484",
+    "Q2541808",
+    "Q25443907",
+    "Q2593147",
+    "Q2633363",
+    "Q2669653",
+    "Q2676799",
+    "Q28195040",
+    "Q28403087",
+    "Q2890475",
+    "Q29022164",
+    "Q2982210",
+    "Q3098282",
+    "Q3252495",
+    "Q3321644",
+    "Q35876883",
+    "Q38251007",
+    "Q39055345",
+    "Q43747706",
+    "Q4384231",
+    "Q4784935",
+    "Q4788280",
+    "Q4794851",
+    "Q4811032",
+    "Q4852197",
+    "Q4854002",
+    "Q4855570",
+    "Q48781395",
+    "Q4920576",
+    "Q4925229",
+    "Q4955015",
+    "Q4966008",
+    "Q4973770",
+    "Q4980505",
+    "Q5025689",
+    "Q5038395",
+    "Q5058488",
+    "Q5058501",
+    "Q5058504",
+    "Q5058516",
+    "Q50602",
+    "Q5072178",
+    "Q5130982",
+    "Q5135802",
+    "Q5158850",
+    "Q5178943",
+    "Q518259",
+    "Q5193058",
+    "Q5197229",
+    "Q5214200",
+    "Q5250634",
+    "Q5305874",
+    "Q5308259",
+    "Q5315201",
+    "Q5330661",
+    "Q5330804",
+    "Q5368425",
+    "Q5379212",
+    "Q54818167",
+    "Q5576742",
+    "Q5642627",
+    "Q5684672",
+    "Q5744790",
+    "Q5794",
+    "Q585779",
+    "Q5887064",
+    "Q6101985",
+    "Q6102152",
+    "Q636457",
+    "Q6408215",
+    "Q6408297",
+    "Q6414342",
+    "Q6414823",
+    "Q6414876",
+    "Q6416377",
+    "Q65081838",
+    "Q6519242",
+    "Q6553673",
+    "Q6558540",
+    "Q6558672",
+    "Q6576785",
+    "Q6658535",
+    "Q6672536",
+    "Q6682370",
+    "Q6747305",
+    "Q6747467",
+    "Q7017405",
+    "Q7017406",
+    "Q7017413",
+    "Q7018269",
+    "Q7063641",
+    "Q7124332",
+    "Q7164563",
+    "Q7292796",
+    "Q7295633",
+    "Q7295636",
+    "Q730213",
+    "Q7335826",
+    "Q7389525",
+    "Q7544491",
+    "Q7567831"
   ]
 }

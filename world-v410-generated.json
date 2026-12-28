@@ -1,17 +1,18 @@
 {
   "stats": {
-    "generatedAt": "2026-11-13T13:12:20.699Z",
+    "generatedAt": "2026-12-28T20:00:14.239Z",
     "added": {
-      "careers": 0,
-      "clubs": 55,
-      "managers": 17,
-      "total": 72
+      "careers": 5,
+      "clubs": 0,
+      "managers": 38,
+      "total": 43
     },
-    "total": 72,
+    "total": 115,
     "categories": {
       "Stadi leggendari": 28,
       "Grandi club": 27,
-      "Allenatori e tecnici": 17
+      "Allenatori e tecnici": 55,
+      "Leggende del calcio": 5
     },
     "sources": [
       "Wikidata P54",
@@ -1170,6 +1171,694 @@
       "answer": 2,
       "explanation": "Wikidata associa Armando Madonna a Calcio Portogruaro-Summaga attraverso la proprietà P286.",
       "source": "https://www.wikidata.org/wiki/Q913041",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-87a8e3932f5893e686",
+      "category": "Leggende del calcio",
+      "kind": "Carriere di grandi protagonisti",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Christian Poulsen secondo Wikidata?",
+      "options": [
+        "Juventus FC e Sevilla Fútbol Club",
+        "Atalanta Bergamasca Calcio e Valencia Club de Fútbol",
+        "Alma Juventus Fano 1906 e Internazionale Torino"
+      ],
+      "answer": 0,
+      "explanation": "Le schede Wikidata associano Christian Poulsen sia a Juventus FC sia a Sevilla Fútbol Club.",
+      "source": "https://www.wikidata.org/wiki/Q204141",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-9fe1ea5d101a9e6203",
+      "category": "Leggende del calcio",
+      "kind": "Carriere di grandi protagonisti",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Roberto Anzolin secondo Wikidata?",
+      "options": [
+        "Alma Juventus Fano 1906 e Internazionale Torino",
+        "Atalanta Bergamasca Calcio e Juventus FC",
+        "Sevilla Fútbol Club e Valencia Club de Fútbol"
+      ],
+      "answer": 1,
+      "explanation": "Le schede Wikidata associano Roberto Anzolin sia a Juventus FC sia a Atalanta Bergamasca Calcio.",
+      "source": "https://www.wikidata.org/wiki/Q62255",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-e4ce06876c22da9800",
+      "category": "Leggende del calcio",
+      "kind": "Carriere di grandi protagonisti",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Marcelo Estigarribia secondo Wikidata?",
+      "options": [
+        "Atalanta Bergamasca Calcio e Juventus FC",
+        "Alma Juventus Fano 1906 e Valencia Club de Fútbol",
+        "Internazionale Torino e Sevilla Fútbol Club"
+      ],
+      "answer": 0,
+      "explanation": "Le schede Wikidata associano Marcelo Estigarribia sia a Juventus FC sia a Atalanta Bergamasca Calcio.",
+      "source": "https://www.wikidata.org/wiki/Q456893",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-03b7097e8da3a6d815",
+      "category": "Leggende del calcio",
+      "kind": "Carriere di grandi protagonisti",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Ernesto Chevantón secondo Wikidata?",
+      "options": [
+        "Internazionale Torino e Valencia Club de Fútbol",
+        "Alma Juventus Fano 1906 e Juventus FC",
+        "Atalanta Bergamasca Calcio e Sevilla Fútbol Club"
+      ],
+      "answer": 2,
+      "explanation": "Le schede Wikidata associano Ernesto Chevantón sia a Sevilla Fútbol Club sia a Atalanta Bergamasca Calcio.",
+      "source": "https://www.wikidata.org/wiki/Q259247",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-61250755359ed3464d",
+      "category": "Leggende del calcio",
+      "kind": "Carriere di grandi protagonisti",
+      "difficulty": 2,
+      "question": "Quale coppia di club compare nella carriera di Alexis Ruano Delgado secondo Wikidata?",
+      "options": [
+        "Sevilla Fútbol Club e Valencia Club de Fútbol",
+        "Internazionale Torino e Juventus FC",
+        "Alma Juventus Fano 1906 e Atalanta Bergamasca Calcio"
+      ],
+      "answer": 0,
+      "explanation": "Le schede Wikidata associano Alexis Ruano Delgado sia a Valencia Club de Fútbol sia a Sevilla Fútbol Club.",
+      "source": "https://www.wikidata.org/wiki/Q312942",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-598eb8712b2320947a",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Sevilla Fútbol Club nella scheda Wikidata consultata?",
+      "options": [
+        "Jim Harvey",
+        "Martin Scott",
+        "Luis García Plaza"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Luis García Plaza a Sevilla Fútbol Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q10329",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-fa4937717e4db5ff29",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Valencia Club de Fútbol nella scheda Wikidata consultata?",
+      "options": [
+        "Gary Rowett",
+        "Javier Aguirre",
+        "Davie Kirkwood"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Javier Aguirre a Valencia Club de Fútbol attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q10333",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-bf5203b00140aaa657",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Futbol Club Barcelona B nella scheda Wikidata consultata?",
+      "options": [
+        "Terry Burton",
+        "Rafael Márquez",
+        "Armando Madonna"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Rafael Márquez a Futbol Club Barcelona B attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q10467",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-ba09f98ea590a2f085",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Valencia CF Femenino B nella scheda Wikidata consultata?",
+      "options": [
+        "Fernando Martín Carreras",
+        "Enzo Maresca",
+        "Warren Joyce"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Fernando Martín Carreras a Valencia CF Femenino B attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q108909195",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-3391505962a391dabd",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Real Racing Club de Santander nella scheda Wikidata consultata?",
+      "options": [
+        "Martin Scott",
+        "Martin O'Neill",
+        "José Alberto López"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa José Alberto López a Real Racing Club de Santander attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q12236",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-9525a8c305f1741577",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Real Sporting de Gijón nella scheda Wikidata consultata?",
+      "options": [
+        "Maurizio Sarri",
+        "Nicolás Larcamón",
+        "John Brownlie"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Nicolás Larcamón a Real Sporting de Gijón attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q12278",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-92c2aa0413db5b2826",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Liverpool FC nella scheda Wikidata consultata?",
+      "options": [
+        "Willie Donachie",
+        "Andoni Iraola",
+        "Stephen Baxter"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Andoni Iraola a Liverpool FC attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q1130849",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-778e318737e3f664ac",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Real Sporting de Gijón C nella scheda Wikidata consultata?",
+      "options": [
+        "Pablo Pantiga",
+        "Luciano Spalletti",
+        "Armando Madonna"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Pablo Pantiga a Real Sporting de Gijón C attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q118500005",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-533984a90f6650d0be",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Villarreal Club de Fútbol nella scheda Wikidata consultata?",
+      "options": [
+        "Roberto De Zerbi",
+        "Juan Carlos Rojo",
+        "Iñigo Pérez"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Iñigo Pérez a Villarreal Club de Fútbol attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q12297",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-d6856cd96eebdfb286",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di F.C. United of Manchester nella scheda Wikidata consultata?",
+      "options": [
+        "José Alberto López",
+        "Karl Marginson",
+        "Samuel Baños Cardín"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Karl Marginson a F.C. United of Manchester attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q18274",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-30bf41fd68abbd0179",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Newcastle Town Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Robin van der Laan",
+        "Juan Carlos Rojo",
+        "Roberto De Zerbi"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Robin van der Laan a Newcastle Town Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q18485",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-d50621ac07bb8bca08",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Manchester United FC nella scheda Wikidata consultata?",
+      "options": [
+        "Gennaro Gattuso",
+        "José Pedrosa Galán",
+        "Mauricio Pochettino"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Mauricio Pochettino a Manchester United FC attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q18656",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-a4de10739860146335",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Aston Villa F.C. nella scheda Wikidata consultata?",
+      "options": [
+        "Unai Emery",
+        "Gary Rowett",
+        "Daniele Bonera"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Unai Emery a Aston Villa F.C. attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q18711",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-8d67c49c5dd55f6bf1",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Newcastle United Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Warren Joyce",
+        "Enzo Maresca",
+        "Matthias Jaissle"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Matthias Jaissle a Newcastle United Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q18716",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-6455264e9a0ffa8c9b",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Queens Park Rangers F.C. nella scheda Wikidata consultata?",
+      "options": [
+        "José Alberto López",
+        "John Brownlie",
+        "Julien Stéphan"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Julien Stéphan a Queens Park Rangers F.C. attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q18723",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-49de6d6de93e68f18c",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Stalybridge Celtic Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Jim Harvey",
+        "Oliver Glasner",
+        "Martin Scott"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Jim Harvey a Stalybridge Celtic Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q1849964",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-20d1a5ef3e0d909fd1",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Manchester 62 Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "José Pedrosa Galán",
+        "Luciano Spalletti",
+        "Maurizio Sarri"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa José Pedrosa Galán a Manchester 62 Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q17317546",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-2170b766bc8176757b",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Tottenham Hotspur F.C. nella scheda Wikidata consultata?",
+      "options": [
+        "Stephen Baxter",
+        "Roberto De Zerbi",
+        "Álvaro Arbeloa"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Roberto De Zerbi a Tottenham Hotspur F.C. attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q18741",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-19ad6251667398b0d7",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Leicester City F.C. nella scheda Wikidata consultata?",
+      "options": [
+        "Andoni Iraola",
+        "Daniele Bonera",
+        "Gary Rowett"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Gary Rowett a Leicester City F.C. attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q19481",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-8b089afb2d07d6101f",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Nottingham Forest Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Oliver Glasner",
+        "Albert Ferri",
+        "Javier Aguirre"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Oliver Glasner a Nottingham Forest Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q19490",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-b398fb0e1a526fa813",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Celtic Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Martin O'Neill",
+        "Mauricio Pochettino",
+        "Lluís Elcacho"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Martin O'Neill a Celtic Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q19593",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-f68d8e366de2700f7c",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Rangers Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Enzo Maresca",
+        "Derek McInnes",
+        "Paolo Vanoli"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Derek McInnes a Rangers Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q19597",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-c381c4c70ad1a6fd65",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di UWIC Inter Cardiff Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Pablo Pantiga",
+        "Christian Edwards",
+        "José Pedrosa Galán"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Christian Edwards a UWIC Inter Cardiff Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q2096167",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-97f4fc2255e358c1ce",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Boca Juniors F.C. nella scheda Wikidata consultata?",
+      "options": [
+        "Álvaro Arbeloa",
+        "Davie Kirkwood",
+        "Stephen Vaughan, Jr."
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Stephen Vaughan, Jr. a Boca Juniors F.C. attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q19576926",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-bff26efec449c51e73",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Club de Fútbol Sporting Mahonés nella scheda Wikidata consultata?",
+      "options": [
+        "Massimiliano Allegri",
+        "Lluís Elcacho",
+        "Enzo Maresca"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Lluís Elcacho a Club de Fútbol Sporting Mahonés attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q2332097",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-d5fadba0341c7d006d",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Futbol Club Barcelona C nella scheda Wikidata consultata?",
+      "options": [
+        "Juan Carlos Rojo",
+        "Karl Marginson",
+        "Davie Kirkwood"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Juan Carlos Rojo a Futbol Club Barcelona C attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q2346842",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-8160624fb154003f85",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Liverpool F.C. Reserves and Academy nella scheda Wikidata consultata?",
+      "options": [
+        "Alex Inglethorpe",
+        "Luciano Spalletti",
+        "Juan Carlos Rojo"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Alex Inglethorpe a Liverpool F.C. Reserves and Academy attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q2380229",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-d16a0675ccac6bf1be",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Sporting Villanueva Promesas nella scheda Wikidata consultata?",
+      "options": [
+        "Warren Joyce",
+        "Albert Ferri",
+        "Massimiliano Allegri"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Albert Ferri a Sporting Villanueva Promesas attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q2512049",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-547e91e381edf4d722",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Carrick Rangers Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Rúben Amorim",
+        "Armando Madonna",
+        "Stephen Baxter"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Stephen Baxter a Carrick Rangers Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q2541808",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-7f3e7fd828e3684d87",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Chelsea F.C. Development Squad and Academy nella scheda Wikidata consultata?",
+      "options": [
+        "Dermot Drummy",
+        "Gian Piero Gasperini",
+        "Daniele Bonera"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Dermot Drummy a Chelsea F.C. Development Squad and Academy attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q2669653",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-277a6eb5495608ec34",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Sporting de Gijón B nella scheda Wikidata consultata?",
+      "options": [
+        "Steven Mackay",
+        "Marc Skinner",
+        "Samuel Baños Cardín"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Samuel Baños Cardín a Sporting de Gijón B attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q2982210",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-13e37738c5f03a559f",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Manchester City FC nella scheda Wikidata consultata?",
+      "options": [
+        "Christian Edwards",
+        "Mauricio Pochettino",
+        "Enzo Maresca"
+      ],
+      "answer": 2,
+      "explanation": "Wikidata associa Enzo Maresca a Manchester City FC attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q50602",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-42380ae7fe64392936",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Celtic Nation F.C. nella scheda Wikidata consultata?",
+      "options": [
+        "Steven Skinner",
+        "Davie Kirkwood",
+        "Nicolás Larcamón"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Steven Skinner a Celtic Nation F.C. attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q5058516",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-01897801ced45148f7",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Cove Rangers F.C. nella scheda Wikidata consultata?",
+      "options": [
+        "Stefano Vecchi",
+        "Paul Hartley",
+        "Samuel Baños Cardín"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Paul Hartley a Cove Rangers F.C. attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q5178943",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-f48cf7db8399904780",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Manchester United Women Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "Matthias Jaissle",
+        "Marc Skinner",
+        "Ole Gunnar Solskjær"
+      ],
+      "answer": 1,
+      "explanation": "Wikidata associa Marc Skinner a Manchester United Women Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q54818167",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-b157e390d043281dff",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Everton Football Club nella scheda Wikidata consultata?",
+      "options": [
+        "David Moyes",
+        "Terry Burton",
+        "Davie Kirkwood"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa David Moyes a Everton Football Club attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q5794",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-03d7e5f3356cd5c909",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Real Madrid Juvenil nella scheda Wikidata consultata?",
+      "options": [
+        "Álvaro Arbeloa",
+        "Iñigo Pérez",
+        "Marc Skinner"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Álvaro Arbeloa a Real Madrid Juvenil attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q6101985",
+      "sourceName": "Wikidata CC0"
+    },
+    {
+      "id": "v410-796ba0670317d593e1",
+      "category": "Allenatori e tecnici",
+      "kind": "Allenatori grandi squadre",
+      "difficulty": 2,
+      "question": "Quale tecnico è registrato come allenatore di Newcastle United F.C. Reserves and Academy nella scheda Wikidata consultata?",
+      "options": [
+        "Willie Donachie",
+        "Paolo Bianco",
+        "Fernando Martín Carreras"
+      ],
+      "answer": 0,
+      "explanation": "Wikidata associa Willie Donachie a Newcastle United F.C. Reserves and Academy attraverso la proprietà P286.",
+      "source": "https://www.wikidata.org/wiki/Q6576785",
       "sourceName": "Wikidata CC0"
     }
   ]
